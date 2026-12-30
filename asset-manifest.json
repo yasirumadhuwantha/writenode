@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/writenode/static/css/main.877a48f2.css",
+    "main.js": "/writenode/static/js/main.7dc80282.js",
+    "static/media/page-not-found.jpg": "/writenode/static/media/page-not-found.e6d535b7eef0dbfbc940.jpg",
+    "static/media/logo.png": "/writenode/static/media/logo.729fe42e7d23a7906fd5.png",
+    "index.html": "/writenode/index.html",
+    "main.877a48f2.css.map": "/writenode/static/css/main.877a48f2.css.map",
+    "main.7dc80282.js.map": "/writenode/static/js/main.7dc80282.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.877a48f2.css",
+    "static/js/main.7dc80282.js"
+  ]
+}
